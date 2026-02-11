@@ -1,0 +1,86 @@
+<resources>
+    <!-- App Launch Screen -->
+    <string name="app_name">FitLife</string>
+    <string name="createAccBtn">Create Account</string>
+    <string name="signInBtn">Sign In</string>
+    <string name="orTxt">or</string>
+    <string name="dumbbellsContentDesc">Dumbbells</string>
+
+    <!-- Create Account Screen -->
+    <string name="createAccTitle">Create Account</string>
+    <string name="fillRegisterInfoTxt">Fill your information to register an account</string>
+    <string name="displayNameTxt">Name</string>
+    <string name="displayNameHint">Enter display name</string>
+    <string name="emailTxt">Email</string>
+    <string name="emailHint">Enter your email</string>
+    <string name="passwordTxt">Password</string>
+    <string name="passwordHint">Create your password</string>
+    <string name="createAccLinkTxt">Already have an account? <u>Sign in</u></string>
+
+    <!-- Sign In Screen -->
+    <string name="signInTitle">Sign In</string>
+    <string name="fillSignInInfoTxt">Fill your information to log in to your account</string>
+    <string name="passwordHintSignIn">Enter your password</string>
+    <string name="signInLinkTxt">Don\'t have an account? <u>Sign up</u></string>
+
+    <!-- Dashboard Screen -->
+    <string name="profileTxt">FL</string>
+    <string name="defaultDisplayName">Display Name</string>
+    <string name="menuTitleTxt">Menu</string>
+    <string name="logOutMenuItemTxt">Log out</string>
+    <string name="menuIconContentDesc">Menu Icon</string>
+    <string name="workoutRoutineTitle">Workout Routines</string>
+    <string name="gestureHintTxt">Swipe ← delete • Swipe → complete • Shake phone / long press the above title to reset</string>
+    <string name="addWorkoutRoutineFabContDesc">Workout Routines</string>
+
+    <!-- Workout Routine Card -->
+    <string name="workoutRoutineCardTitle">Full-Body Strength Training</string>
+    <string name="workoutRoutineImgContDesc">Workout Routine Image</string>
+
+    <!-- Exercise Screen -->
+    <string name="exerciseTitle">Exercises</string>
+    <string name="gestureHintTxt2">Swipe ← delete • Swipe → complete</string>
+    <string name="sendExerciseFab">Send</string>
+
+    <!-- Exercise Card -->
+    <string name="exerciseName">Exercise Name</string>
+    <string name="exerciseSets">sets •</string>
+    <string name="exerciseReps">reps / seconds</string>
+    <string name="exerciseEquipment">Equipment:</string>
+    <string name="exerciseInstruction">Instruction:</string>
+
+    <!-- Add Routine -->
+    <string name="addRoutineTitle">Add Workout Routine</string>
+    <string name="routineTitleTxt">Routine Title</string>
+    <string name="routineTitleHint">Enter routine title</string>
+    <string name="routineImageTitle">Pick Background Image (optional)</string>
+    <string name="saveRoutineBtn">Save</string>
+
+    <!-- Add Exercise -->
+    <string name="addExerciseTitle">Add Exercise</string>
+    <string name="addExerciseNameTitle">Name</string>
+    <string name="addExerciseNameHint">Enter exercise name</string>
+    <string name="addExerciseSetsTitle">Sets</string>
+    <string name="addExerciseSetsHint">Enter number of sets</string>
+    <string name="addExerciseRepsTitle">Reps</string>
+    <string name="addExerciseRepsHint">Enter number of reps</string>
+    <string name="addEquipmentTitle">Equipment</string>
+    <string name="addEquipmentHint">Enter equipment (optional)</string>
+    <string name="addInstructionTitle">Instruction</string>
+    <string name="addInstructionHint">Enter instruction (optional)</string>
+    <string name="saveExerciseBtn">Save</string>
+
+    <!-- Edit Exercise -->
+    <string name="editExerciseTitle">Edit Exercise</string>
+    <string name="editExerciseNameTitle">Name</string>
+    <string name="exerciseNameHint">Enter exercise name</string>
+    <string name="editExerciseSetsTitle">Sets</string>
+    <string name="exerciseSetsHint">Enter number of sets</string>
+    <string name="editExerciseRepsTitle">Reps</string>
+    <string name="exerciseRepsHint">Enter number of reps</string>
+    <string name="editEquipmentTitle">Equipment</string>
+    <string name="editEquipmentHint">Enter equipment</string>
+    <string name="editInstructionTitle">Instruction</string>
+    <string name="editInstructionHint">Enter instruction</string>
+    <string name="updateExerciseBtn">Update</string>
+</resources>

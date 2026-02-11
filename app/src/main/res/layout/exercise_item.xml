@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:id="@+id/exerciseCardView"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="16dp"
+    android:layout_marginHorizontal="12dp"
+    card_view:cardCornerRadius="20dp"
+    card_view:cardElevation="10dp"
+    android:checkable="true"
+    card_view:checkedIconSize="25dp"
+    card_view:checkedIconMargin="16dp"
+    card_view:checkedIconTint="@color/dark_gray"
+    card_view:checkedIconGravity="BOTTOM_END">
+
+    <!-- Exercise Card Details -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:ignore="UseCompoundDrawables">
+
+            <!-- Exercise name -->
+            <TextView
+                android:id="@+id/exerciseName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/exerciseName"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="10dp"
+                android:layout_marginEnd="15dp"/>
+
+            <!-- Edit exercise -->
+            <ImageView
+                android:id="@+id/editIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/outline_edit_24" />
+
+        </LinearLayout>
+
+        <!-- Sets and reps -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/exerciseSetsValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3"
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="5dp"/>
+
+            <TextView
+                android:id="@+id/exerciseSetsTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/exerciseSets"
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="5dp"
+                android:layout_marginHorizontal="3dp"/>
+
+            <TextView
+                android:id="@+id/exerciseRepsValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12"
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="5dp"
+                android:layout_marginEnd="4dp"/>
+
+            <TextView
+                android:id="@+id/exerciseRepsTxt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/exerciseReps"
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="5dp"/>
+
+        </LinearLayout>
+
+        <!-- Equipments -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/exerciseEquipmentTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/exerciseEquipment"
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="10dp"
+                android:layout_marginEnd="5dp"/>
+
+            <TextView
+                android:id="@+id/exerciseEquipmentValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="None"
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray"
+                android:layout_marginBottom="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Instruction -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/exerciseInstructionTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/exerciseInstruction"
+                android:textSize="16sp"
+                android:layout_marginBottom="5dp"
+                android:textColor="@color/dark_gray" />
+
+            <TextView
+                android:id="@+id/exerciseInstructionValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Short to the point exercise instruction that clearly explains how to do it properly to avoid injuries."
+                android:textSize="16sp"
+                android:textColor="@color/dark_gray" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Material Checkbox -->
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/exerciseCbo"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="8dp"
+        android:layout_gravity="top|end"
+        android:visibility="visible" />
+
+</com.google.android.material.card.MaterialCardView>
